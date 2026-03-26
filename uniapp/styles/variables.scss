@@ -1,0 +1,69 @@
+/**
+ * 校园二手交易平台 - 全局样式变量
+ * 基于 UI 设计规范
+ */
+
+// ==================== 色彩体系 ====================
+// 主色调
+$primary-color: #FF6B35;           // 活力橙 - 主色
+$primary-light: #FF8A5C;           // 活力橙浅色
+$primary-dark: #E55A2B;            // 活力橙深色
+
+// 辅助色
+$success-color: #2ECC71;           // 清新绿 - 成功/已完成
+$info-color: #3498DB;              // 天空蓝 - 信息/链接
+$warning-color: #F39C12;           // 警告色
+$error-color: #E74C3C;             // 错误色
+
+// 中性色
+$text-primary: #333333;            // 主要文字
+$text-secondary: #666666;          // 次要文字
+$text-placeholder: #999999;        // 占位文字
+$text-disabled: #CCCCCC;           // 禁用文字
+
+// 背景色
+$bg-page: #F8F8F8;                 // 页面背景
+$bg-card: #FFFFFF;                 // 卡片背景
+$bg-grey: #F5F5F5;                 // 灰色背景
+
+// 边框色
+$border-color: #EEEEEE;            // 边框颜色
+$divider-color: #E8E8E8;           // 分割线颜色
+
+// ==================== 尺寸规范 ====================
+// 圆角
+$radius-sm: 8rpx;                  // 小圆角
+$radius-md: 16rpx;                 // 中圆角（卡片）
+$radius-lg: 24rpx;                 // 大圆角
+$radius-full: 999rpx;              // 全圆角（标签/按钮）
+
+// 间距
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-md: 24rpx;
+$spacing-lg: 32rpx;
+$spacing-xl: 48rpx;
+
+// 字体大小
+$font-xs: 22rpx;                   // 辅助文字
+$font-sm: 24rpx;                   // 小号文字
+$font-md: 28rpx;                   // 正文
+$font-lg: 32rpx;                   // 标题
+$font-xl: 36rpx;                   // 大标题
+$font-xxl: 48rpx;                  // 特大标题
+
+// ==================== 投影效果 ====================
+$shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.04);
+$shadow-md: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 8rpx 24rpx rgba(0, 0, 0, 0.12);
+
+// ==================== 动效时长 ====================
+$transition-fast: 0.15s;
+$transition-normal: 0.2s;
+$transition-slow: 0.3s;
+
+// ==================== 组件高度 ====================
+$navbar-height: 88rpx;
+$tabbar-height: 100rpx;
+$button-height: 88rpx;
+$input-height: 80rpx;

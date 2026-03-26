@@ -1,0 +1,2 @@
+"use strict";const e=require("../utils/request.js");exports.createAddress=function(s,t={}){return e.request.post("/address",s,t)},exports.deleteAddress=function(s,t={}){return e.request.delete(`/address/${s}`,t)},exports.getAddressList=function(s={}){return e.request.get("/address/list",null,s)},exports.setDefaultAddress=function(s,t={}){return e.request.put(`/address/${s}/default`,null,t)},exports.updateAddress=function(s,t,r={}){return e.request.put(`/address/${s}`,t,r)};
+//# sourceMappingURL=../../.sourcemap/mp-weixin/apis/address.js.map

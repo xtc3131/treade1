@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "卖家评价",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "up-navbar": "../../uni_modules/uview-plus/components/u-navbar/u-navbar",
+    "up-icon": "../../uni_modules/uview-plus/components/u-icon/u-icon",
+    "up-loadmore": "../../uni_modules/uview-plus/components/u-loadmore/u-loadmore",
+    "up-empty": "../../uni_modules/uview-plus/components/u-empty/u-empty"
+  }
+}

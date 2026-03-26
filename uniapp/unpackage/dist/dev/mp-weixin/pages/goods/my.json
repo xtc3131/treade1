@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "我的发布",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "up-icon": "../../uni_modules/uview-plus/components/u-icon/u-icon",
+    "up-navbar": "../../uni_modules/uview-plus/components/u-navbar/u-navbar"
+  }
+}

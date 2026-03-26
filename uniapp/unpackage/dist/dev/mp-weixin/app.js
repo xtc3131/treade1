@@ -1,0 +1,2 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const e=require("./common/vendor.js"),n=require("./uni_modules/uview-plus/index.js");Math;const o={onLaunch:function(){e.index.__f__("log","at App.vue:5","App Launch")},onShow:function(){e.index.__f__("log","at App.vue:8","App Show")},onHide:function(){e.index.__f__("log","at App.vue:11","App Hide")}};function p(){const p=e.createSSRApp(o),t=e.createPinia();return p.use(t),p.use(n.uviewPlus),{app:p}}p().app.mount("#app"),exports.createApp=p;
+//# sourceMappingURL=../.sourcemap/mp-weixin/app.js.map

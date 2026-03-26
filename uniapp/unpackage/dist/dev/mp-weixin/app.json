@@ -1,0 +1,38 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/auth/login",
+    "pages/auth/register",
+    "pages/auth/forget",
+    "pages/my/my",
+    "pages/profile/index",
+    "pages/profile/password",
+    "pages/profile/auth",
+    "pages/profile/address",
+    "pages/profile/wallet",
+    "pages/profile/reviews",
+    "pages/goods/detail",
+    "pages/goods/publish",
+    "pages/goods/my",
+    "pages/order/confirm",
+    "pages/order/pay",
+    "pages/order/detail",
+    "pages/order/buy",
+    "pages/order/sell",
+    "pages/chat/list",
+    "pages/chat/detail",
+    "pages/notice/list",
+    "pages/notice/detail",
+    "pages/feedback/list",
+    "pages/feedback/submit",
+    "pages/feedback/detail",
+    "pages/seller/reviews"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "校园二手交易",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "usingComponents": {}
+}

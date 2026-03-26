@@ -1,0 +1,313 @@
+/**
+ * 校园二手交易平台 - 通用样式类
+ * 基于 UI 设计规范
+ */
+
+@import './variables.scss';
+
+// ==================== 页面基础 ====================
+.page-container {
+  min-height: 100vh;
+  background: $bg-page;
+  padding-bottom: calc(#{$tabbar-height} + 40rpx);
+}
+
+.page-content {
+  padding: $spacing-md;
+}
+
+// ==================== 卡片样式 ====================
+.card {
+  background: $bg-card;
+  border-radius: $radius-md;
+  box-shadow: $shadow-sm;
+  overflow: hidden;
+  
+  &-header {
+    padding: $spacing-md;
+    border-bottom: 1rpx solid $border-color;
+  }
+  
+  &-body {
+    padding: $spacing-md;
+  }
+  
+  &-footer {
+    padding: $spacing-md;
+    border-top: 1rpx solid $border-color;
+  }
+}
+
+// ==================== 按钮样式 ====================
+.btn-primary {
+  background: $primary-color !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: $radius-full !important;
+  transition: transform $transition-normal, opacity $transition-normal;
+  
+  &:active {
+    transform: scale(0.96);
+    opacity: 0.9;
+  }
+}
+
+.btn-success {
+  background: $success-color !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: $radius-full !important;
+  
+  &:active {
+    transform: scale(0.96);
+    opacity: 0.9;
+  }
+}
+
+.btn-info {
+  background: $info-color !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: $radius-full !important;
+  
+  &:active {
+    transform: scale(0.96);
+    opacity: 0.9;
+  }
+}
+
+.btn-outline {
+  background: transparent !important;
+  color: $primary-color !important;
+  border: 2rpx solid $primary-color !important;
+  border-radius: $radius-full !important;
+  
+  &:active {
+    background: rgba($primary-color, 0.1) !important;
+  }
+}
+
+// ==================== 标签样式 ====================
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6rpx 16rpx;
+  border-radius: $radius-sm;
+  font-size: $font-xs;
+  
+  &-primary {
+    background: rgba($primary-color, 0.1);
+    color: $primary-color;
+  }
+  
+  &-success {
+    background: rgba($success-color, 0.1);
+    color: $success-color;
+  }
+  
+  &-info {
+    background: rgba($info-color, 0.1);
+    color: $info-color;
+  }
+  
+  &-warning {
+    background: rgba($warning-color, 0.1);
+    color: $warning-color;
+  }
+  
+  &-error {
+    background: rgba($error-color, 0.1);
+    color: $error-color;
+  }
+}
+
+// ==================== 价格样式（DIN字体风格） ====================
+.price {
+  color: $primary-color;
+  font-weight: 600;
+  font-family: 'DIN', 'Helvetica Neue', sans-serif;
+  
+  &-sm {
+    font-size: $font-md;
+  }
+  
+  &-md {
+    font-size: $font-lg;
+  }
+  
+  &-lg {
+    font-size: $font-xl;
+  }
+  
+  &::before {
+    content: '¥';
+    font-size: 0.75em;
+    margin-right: 2rpx;
+  }
+}
+
+// ==================== 徽章样式 ====================
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4rpx 12rpx;
+  border-radius: $radius-sm;
+  font-size: $font-xs;
+  
+  &-verified {
+    background: $success-color;
+    color: #fff;
+    
+    &::before {
+      content: '';
+      width: 16rpx;
+      height: 16rpx;
+      margin-right: 6rpx;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z'/%3E%3C/svg%3E") no-repeat center;
+      background-size: contain;
+    }
+  }
+  
+  &-pending {
+    background: $warning-color;
+    color: #fff;
+  }
+}
+
+// ==================== 空状态 ====================
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-xl * 2;
+  
+  &-icon {
+    width: 160rpx;
+    height: 160rpx;
+    margin-bottom: $spacing-lg;
+    opacity: 0.5;
+  }
+  
+  &-text {
+    color: $text-placeholder;
+    font-size: $font-md;
+  }
+}
+
+// ==================== 骨架屏 ====================
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e8e8e8 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: skeleton-loading 1.5s infinite;
+  border-radius: $radius-sm;
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+// ==================== 分割线 ====================
+.divider {
+  height: 1rpx;
+  background: $divider-color;
+  margin: $spacing-md 0;
+}
+
+// ==================== 列表项 ====================
+.list-item {
+  display: flex;
+  align-items: center;
+  padding: $spacing-md;
+  background: $bg-card;
+  
+  &:active {
+    background: $bg-grey;
+  }
+  
+  &-content {
+    flex: 1;
+    min-width: 0;
+  }
+  
+  &-title {
+    font-size: $font-md;
+    color: $text-primary;
+    margin-bottom: 4rpx;
+  }
+  
+  &-desc {
+    font-size: $font-sm;
+    color: $text-secondary;
+  }
+  
+  &-arrow {
+    color: $text-placeholder;
+    margin-left: $spacing-sm;
+  }
+}
+
+// ==================== Flex 工具类 ====================
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-1 {
+  flex: 1;
+  min-width: 0;
+}
+
+// ==================== 文字工具类 ====================
+.text-primary {
+  color: $primary-color;
+}
+
+.text-success {
+  color: $success-color;
+}
+
+.text-info {
+  color: $info-color;
+}
+
+.text-warning {
+  color: $warning-color;
+}
+
+.text-error {
+  color: $error-color;
+}
+
+.text-secondary {
+  color: $text-secondary;
+}
+
+.text-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-ellipsis-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
